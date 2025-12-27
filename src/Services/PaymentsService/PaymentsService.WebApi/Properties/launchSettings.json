@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PaymentsService.WebApi": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
